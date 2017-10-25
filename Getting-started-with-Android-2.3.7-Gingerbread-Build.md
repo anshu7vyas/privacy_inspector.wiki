@@ -1,6 +1,6 @@
-Building and running Android 2.3.7 requires the freely available Linux distribution Ubuntu. It is recommended to use the desktop version of Ubuntu 10.04 LTS (64-bit), a.k.a, Lucid Lynx. Building Gingerbread on Ubuntu 12.04 LTS, 14.04 LTS and 15.04 was not successful because the versions of tools required for building Gingerbread were updated in these versions of OS.
+Building and running Android 2.3.7 requires the freely available Linux distribution Ubuntu. It is recommended to use the desktop version of **Ubuntu 10.04 LTS (64-bit)**, a.k.a, **Lucid Lynx**. Building Gingerbread on Ubuntu 12.04 LTS, 14.04 LTS and 15.04 was not successful because the versions of tools required for building Gingerbread were updated in these versions of OS.
 
-The following steps explain how to install Ubuntu 10.04 Lucid Lynx as Guest OS in VirtualBox with recommended/preferred settings: 
+The following steps explain how to install **Ubuntu 10.04 Lucid Lynx** as Guest OS in **VirtualBox** with recommended/preferred settings: 
 1.	Download VirtualBox for your platform.
 2.	Download Ubuntu 10.04 LTS Lucid Lynx (64-bit).
 3.	Launch VirtualBox
