@@ -16,9 +16,9 @@ The following steps explain how to install **Ubuntu 10.04 Lucid Lynx** as Guest 
 13.	Select your preferred settings (Language, time zone, keyboard layout).
 14.	In the disk partitioner, select Specify partitions manually (2nd option). 
 15.	Recommended:
-	swap : 16GB (Source : http://source.android.com/source/requirements.html)
-	root/: 25GB 
-	/home : 200GB (or more, according to need)
+	- Swap: 16GB (Source: http://source.android.com/source/requirements.html)
+	- root/: 25GB 
+	- /home: 200GB (or more, according to need)
 16.	You can choose the first option (Erase the entire disk), but then you wouldn’t be able to give more space to swap).
 17.	In the following dialog, Ubuntu asks some details about the first login.
 18.	Confirm settings and let Ubuntu install itself. This will take a while. At the end click on "Restart now".
@@ -28,7 +28,7 @@ The following steps explain how to install **Ubuntu 10.04 Lucid Lynx** as Guest 
 22.	In Ubuntu, the auto-runner should automatically run the installation script for the guest additions.
 23.	Shutdown Ubuntu. Unmount the CD/DVD ROM. Reboot Ubuntu. You have now completed the Ubuntu installation.
 	
-The following steps explain how to build and run Android 2.3.7 build on Ubuntu 10.04 LTS. The instructions are similar to the Official android source documentation but are tailored to build Android Gingerbread 2.3.7_r1 specifically on Ubuntu 10.04 LTS:
+The following steps explain how to build and run Android 2.3.7 build on Ubuntu 10.04 LTS. **The instructions are similar to the Official Android source documentation but are tailored to build Android Gingerbread 2.3.7_r1 specifically on Ubuntu 10.04 LTS**:
 
 1.	Establishing a build environment:
 This section describes how to set up your local work environment to build the Android source files:
@@ -104,7 +104,7 @@ $ chmod a+x ~/bin/repo
 ```
 
 2.2 Initializing a repo client:
-After installing Repo, setup your client to access the Android source repository:
+After installing Repo, set up your client to access the Android source repository:
 1.	Create an empty directory to hold your working files. Give it any name you like:
 ```
 $ mkdir WORKING_DIRECTORY
